@@ -171,4 +171,10 @@
 
 ---
 
+## 📄 License & Disclaimer
+
+- **Source Code** (`days/**/*.py`, `scripts/`, `site/`): Licensed under the [MIT License](LICENSE).
+- **Documentation & Tutorials** (`docs/`, `days/*/README.md`, `archive/`): Licensed under [CC BY-NC-SA 4.0](LICENSE-DOCS) (Attribution-NonCommercial-ShareAlike 4.0 International).
+- **Disclaimer**: All scripts, calculations, and analyses in this repository are strictly for quantitative research and educational purposes only, and **do not constitute financial, investment, or trading advice**.
+
 <p align="right"><sub>📦 Notes from 2019: <a href="archive/2019">archive/2019</a></sub></p>

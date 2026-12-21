@@ -171,4 +171,10 @@
 
 ---
 
+## 📄 开源协议与免责声明
+
+- **代码部分**（`days/**/*.py`、`scripts/`、`site/`）：基于 [MIT License](LICENSE) 开源，可自由复用与修改。
+- **文档与教程部分**（`docs/`、`days/*/README.md`、`archive/`）：基于 [CC BY-NC-SA 4.0](LICENSE-DOCS) 协议共享（署名、非商业性使用、相同方式共享）。
+- **免责声明**：本仓库所有脚本、回测与分析仅用于价格研究与工程学习，**不构成任何投资或交易建议**。
+
 <p align="right"><sub>📦 2019 年笔记见 <a href="archive/2019">archive/2019</a></sub></p>
